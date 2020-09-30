@@ -1,4 +1,4 @@
-**## Update Guidelines**
+## **Update Guidelines**
 
 Guidelines for updating the application
 
