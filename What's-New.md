@@ -1,4 +1,4 @@
-**## What's New**
+## **What's New**
 
 **An overview of the new features and bug fixes in the past updates can be found here**
 
